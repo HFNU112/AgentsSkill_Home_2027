@@ -1,0 +1,2 @@
+# AgentsSkill_Home_2027
+主仓库用来存放我的skills、全局文件和共享文档
